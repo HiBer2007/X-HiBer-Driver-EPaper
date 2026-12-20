@@ -98,7 +98,7 @@ panel.DeepSleep();
 # 主机单测（MinGW g++ 15.2，-Werror）
 g++ -std=c++17 -Wall -Wextra -Wpedantic -Werror `
   -I ..\X-HiBer-OS\Interface\include -I include `
-  -DXH_EPAPER_VERSION_STRING="0.1.0" `
+  -DXH_EPAPER_VERSION_STRING=\"0.1.0\" `
   src\xh_epd_core.cpp tests\test_drivers.cpp -o test_epaper.exe
 .\test_epaper.exe          # test_epaper: ALL PASS
 ```
